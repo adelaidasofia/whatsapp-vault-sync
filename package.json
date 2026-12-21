@@ -22,7 +22,7 @@
     "test": "node --test test/sync.test.mjs"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.1.0",
+    "@whiskeysockets/baileys": "^7.2.1",
     "pino": "^10.4.0",
     "qrcode-terminal": "^0.12.0"
   },
